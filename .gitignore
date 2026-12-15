@@ -1,0 +1,23 @@
+# STM32CubeIDE build output
+Debug/
+Release/
+
+# Eclipse and STM32CubeIDE local files
+.settings/
+.metadata/
+*.launch
+*.log
+
+# Generated compiler artifacts
+*.o
+*.d
+*.su
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+
+# OS and editor files
+.DS_Store
+Thumbs.db
